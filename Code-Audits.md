@@ -1,0 +1,1 @@
+We have had an audit of the recrypt library performed by a prestigious security auditing firm.
